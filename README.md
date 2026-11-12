@@ -1,8 +1,6 @@
 # MergingEscher
 Merging IMD Maps drawn in Escher into one using Recon3D COBRA model with Claude
 
-# Escher Map Merger
-
 A Python toolkit for combining multiple Escher metabolic pathway maps into a single integrated metabolic network map.
 The toolkit identifies shared metabolites between maps, merges their corresponding network structures, and arranges the resulting maps to produce a coherent visual representation. It also supports the identification and addition of bridging reactions between otherwise disconnected pathways, optionally using a COBRA metabolic model.
 Two merging approaches are available:
